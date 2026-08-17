@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: ai_intergration_session04
+  ai:
+    openai:
+      api-key: ${OPEN_ROUTER_API_KEY}
+      base-url: ${OPEN_ROUTER_BASED_URL}
+      chat:
+        model: ${OPEN_ROUTER_MODEL}
+        temperature: 0.3
